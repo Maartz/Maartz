@@ -1,95 +1,45 @@
-<h1 align="center">William Martin · <code>@Maartz</code></h1>
+# Hi, I'm William
 
-<p align="center">
-  <b>Engineering Manager · Tech Lead</b><br/>
-  <i>Elixir · BEAM · Distributed Systems</i>
-</p>
+I'm a staff engineer, and I do Elixir all day long. In my spare time I do some more, with a bit of Erlang and Swift on the side.
 
-<p align="center">
-  <a href="https://linkedin.com/in/maartz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://alembiclabs.fr"><img src="https://img.shields.io/badge/Alembic_Labs-1a1a1a?style=flat&logo=elixir&logoColor=A371F7" alt="Alembic Labs"/></a>
-  <a href="https://maartz.gitlab.io"><img src="https://img.shields.io/badge/Blog-FC6D26?style=flat&logo=gitlab&logoColor=white" alt="Blog"/></a>
-  <a href="https://exercism.org/profiles/Maartz/testimonials"><img src="https://img.shields.io/badge/Exercism_Mentor-009CAB?style=flat&logo=exercism&logoColor=white" alt="Exercism Mentor"/></a>
-</p>
+I'm open to staff or senior Elixir/Erlang roles, and to engineering manager roles, remote in the EU or the US.
 
----
+[Blog](https://maartz.github.io) · [LinkedIn](https://linkedin.com/in/maartz) · [Exercism](https://exercism.org/profiles/Maartz/testimonials)
 
-> I lead engineering teams and write code in the open.
-> I care about two things: **engineers who grow**, and **systems that hold up under pressure**.
-> The stack is just a tool.
+### What I do
 
-### 🎯 Currently
+I work at **Sonio**. Among other things, I've worked on security, and on guardrails for the code that AI writes, like custom Credo checks to make sure it uses what's already there and doesn't write it a second time.
 
-- 🏗️ Senior Software Engineer at **Constella** — Elixir on fintech / blockchain
-- 🎵 Building **[Aria](https://getaria.app)** — a music companion for Apple Music that listens to what you feel
-- 🧪 Independent consulting through **[Alembic Labs](https://alembiclabs.fr)** — BEAM platforms, CQRS, LiveView
-- 🧑‍🏫 Mentor on **[Exercism](https://exercism.org/profiles/Maartz/testimonials)** since 2022 — Elixir, Ruby, Swift · **50+ engineers mentored**
-- 🎯 Open to **Engineering Manager** roles — Remote EU / US
+Before that I was at **Constella**, doing Elixir for fintech and blockchain.
 
-### 🛠️ Stack I think in
+I also maintain the **[Erlang track on Exercism](https://exercism.org/tracks/erlang)**. And I've been mentoring there since 2022, more than a hundred people so far, in Elixir, Ruby and Swift.
 
-<p>
-  <img src="https://img.shields.io/badge/Elixir-4B275F?style=flat&logo=elixir&logoColor=white" alt="Elixir"/>
-  <img src="https://img.shields.io/badge/Phoenix-FD4F00?style=flat&logo=phoenixframework&logoColor=white" alt="Phoenix"/>
-  <img src="https://img.shields.io/badge/Erlang-A90533?style=flat&logo=erlang&logoColor=white" alt="Erlang"/>
-  <img src="https://img.shields.io/badge/Ruby-CC342D?style=flat&logo=ruby&logoColor=white" alt="Ruby"/>
-  <img src="https://img.shields.io/badge/Rails-CC0000?style=flat&logo=rubyonrails&logoColor=white" alt="Rails"/>
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white" alt="Swift"/>
-  <img src="https://img.shields.io/badge/Zig-F7A41D?style=flat&logo=zig&logoColor=black" alt="Zig"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Neovim-57A143?style=flat&logo=neovim&logoColor=white" alt="Neovim"/>
-</p>
+### On the blog
 
-### 📊 Engineering in numbers
+- [Let's write a Game Boy game in Elixir](https://maartz.github.io/posts/potion/): a square that walks, and a compiler made of macros
+- [The seen and the unseen](https://maartz.github.io/posts/the-seen-and-the-unseen/): one line in a pull request, and the 86 functions behind it
+- [The Lisp that ran Crash Bandicoot](https://maartz.github.io/posts/lisp-crash-bandicoot-1/): how a game studio wrote its own Lisp, twice
 
-<p align="center">
-  <a href="https://github.com/Maartz">
-    <img src="https://streak-stats.demolab.com?user=Maartz&hide_border=true&theme=tokyonight" alt="Streak"/>
-  </a>
-</p>
+### Things I've made
 
-<p align="center">
-  <a href="https://github.com/Maartz">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Maartz&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
-  </a>
-</p>
+- **[atomboy](https://github.com/Maartz/atomboy)**: a Game Boy and Game Boy Color emulator in Elixir. It comes with [Potion](https://github.com/Maartz/atomboy/blob/master/docs/potion.md), a language to write your own Game Boy games, in Elixir too.
+- **[Flyby](https://flyby-check.netlify.app)**: you give it a pull request, it tells you who calls the functions you've changed. On Elixir, it also gives you the routes and the jobs that reach them.
+- **[NN](https://github.com/Maartz/NN)**: a neural network in Erlang, where every neuron is a process.
+- **[ESPingPong](https://github.com/Maartz/ESPingPong)**: two tiny ESP32 chips talking to each other in Erlang, with AtomVM.
+- **[Roost](https://github.com/roost-framework/swift-roost)**: what if Phoenix was written in Swift? It has its own Ecto, called [Spectro](https://github.com/roost-framework/Spectro).
+- **[Aria](https://getaria.app)**: tell her how you feel, she finds the song. For Apple Music.
 
-### 🎵 Aria — a product I'm building
+### Open source on the BEAM
 
-<p>
-  <a href="https://getaria.app">
-    <img src="https://img.shields.io/badge/Aria-getaria.app-A371F7?style=for-the-badge&logo=apple-music&logoColor=white" alt="Aria"/>
-  </a>
-  <img src="https://img.shields.io/badge/status-waitlist_open-success?style=for-the-badge" alt="waitlist open"/>
-</p>
+| Project | What I did | Status |
+|---|---|---|
+| [Elvis](https://github.com/inaka/elvis_core) | A new rule for the Erlang linter: no more than so many fields in a native record ([#664](https://github.com/inaka/elvis_core/pull/664)) | Merged |
+| [Exercism Erlang](https://github.com/exercism/erlang) | The `dnd-character` exercise ([#611](https://github.com/exercism/erlang/pull/611)) | Merged |
+| [Exercism LFE](https://github.com/exercism/lfe) | Two exercises that work with the new test runner ([#339](https://github.com/exercism/lfe/pull/339)) | Merged |
+| [Livebook](https://github.com/livebook-dev/livebook) | Compile errors and warnings in Erlang cells ([#3242](https://github.com/livebook-dev/livebook/pull/3242)), and Erlang cells that know when they're out of date ([#3243](https://github.com/livebook-dev/livebook/pull/3243)) | In review |
+| [Reach](https://github.com/elixir-vibe/reach) | Callers followed from one module to the next ([#86](https://github.com/elixir-vibe/reach/pull/86), as 10NES) | In review |
+| [Exercism test runner](https://github.com/exercism/erlang-test-runner) | One crash doesn't stop all the tests anymore ([#158](https://github.com/exercism/erlang-test-runner/pull/158)) | In review |
 
-> *Tell her how you feel. She finds the song.*
+### Say hi
 
-A music companion for **Apple Music** that listens to what you say — and what you mean.
-Most apps know what you play; none know how you feel. Aria does.
-
-→ **[getaria.app](https://getaria.app)** · join the waitlist
-
-### 🚀 Selected open-source work
-
-- 🔬 **[Spectro](https://github.com/Maartz/Spectro)** — Swift library with a functional bent
-- 🔧 **[SwiftPipeline](https://github.com/Maartz/SwiftPipeline)** — Functional pipeline composition in Swift
-- 🧪 **[kantox_live](https://github.com/Maartz/kantox_live)** — Phoenix LiveView experiment
-- ⚙️ **[ESPingPong](https://github.com/Maartz/ESPingPong)** — Embedded BEAM playground (AtomVM)
-- 🧠 **[NN](https://github.com/Maartz/NN)** — Neural network experiments from scratch
-
-### ✍️ Writing & speaking
-
-I write at [maartz.gitlab.io](https://maartz.gitlab.io) and through [Alembic Labs](https://alembiclabs.fr) — topics include AtomVM, Popcorn (WebAssembly on the BEAM), LiveView Native, and what I've learned leading engineers.
-
-### 🤝 Let's talk
-
-If you're hiring an Engineering Manager who treats engineers as humans first, ships systems that don't wake the team at 3am, and cares about the craft — **let's talk**.
-
-<p>
-  <a href="https://linkedin.com/in/maartz">LinkedIn</a> ·
-  <a href="https://alembiclabs.fr">Alembic Labs</a> ·
-  <a href="https://maartz.gitlab.io">Blog</a>
-</p>
+I'm on [LinkedIn](https://linkedin.com/in/maartz). And if you want to talk about drums or American football, that works too.

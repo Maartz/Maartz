@@ -15,7 +15,7 @@ I have a particular fondness for making the BEAM do things it probably shouldn't
 
 ### Open source
 
-I maintain the Erlang track at [Exercism](https://github.com/exercism/erlang) and contribute to projects across the BEAM ecosystem, including [Livebook](https://github.com/livebook-dev/livebook) and [Elvis](https://github.com/inaka/elvis_core).
+I maintain the [Erlang](https://github.com/exercism/erlang) and [LFE](https://github.com/exercism/lfe) tracks on Exercism. I also contribute to projects across the BEAM ecosystem, including [Livebook](https://github.com/livebook-dev/livebook) and [Elvis](https://github.com/inaka/elvis_core).
 
 ### Writing
 
